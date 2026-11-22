@@ -139,7 +139,7 @@ class MeanAveragePrecisionCallback(keras.callbacks.Callback):
 
         config = self.inference_model.config
 
-        self._verbose_print("Inference model expects inputs:")
+        #self._verbose_print("Inference model expects inputs:")
         # for inp in self.inference_model.keras_model.inputs:
         #     self._verbose_print(f"  {inp.name}  shape={inp.shape}")
 

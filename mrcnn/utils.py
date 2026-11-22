@@ -1632,7 +1632,7 @@ class ResultsCache: #### EDIT PRINTOUTS AND IMPROVE VERBOSITY STUFF
                 "method": key,
                 "is_model":False,
                 "confidence":"N/A",
-                "target_class": getattr("target_class", None),
+                "target_class": getattr(ds, "target_class", None),
                 "sort_method": "iou",
             }
 

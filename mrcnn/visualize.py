@@ -447,16 +447,13 @@ def display_model_overlays(
 def display_models_side_by_side(dataset_name,  model_names, cache,results_dir, image_ids=None,
                                   save=False, show_bbox=False,title=True,
                                   fill_masks=True, linewidth=2, figsize_per_model=(6,6),
-                                  include_original = True
+                                  include_original = True, verbose = False
                                   ):
     """
     Visualize one or more models side by side on the same dataset images.
     Uses the model's config to properly align masks.
     """
-    import matplotlib.pyplot as plt
-    import numpy as np
-    import os
-    
+   
     
 
     if isinstance(model_names, str):
@@ -533,8 +530,9 @@ def display_models_side_by_side(dataset_name,  model_names, cache,results_dir, i
       
             # Get predictions from cache
             r = cache.get_model_pred(model_name, dataset_name, model_config, image_id, verbose=0)
-            print("MASK SHAPE:", r["masks"].shape)
-            print("ROIS SAMPLE:", r["rois"][:5])
+            if verbose:
+                print("MASK SHAPE:", r["masks"].shape)
+                print("ROIS SAMPLE:", r["rois"][:5])
             # Display
             display_instances(
                 molded_image,
@@ -941,7 +939,7 @@ def display_top_masks(image, mask, class_ids, class_names, context_cluster_masks
         m = mask[:, :, np.where(class_ids == class_id)[0]]
         m = np.sum(m * np.arange(1, m.shape[-1] + 1), -1)
         to_display.append(m)
-        print(class_id)
+        #print(class_id)
         titles.append(class_names[class_id] if class_id != -1 else "-")
 
     #optionally display contextual cluster masks in last column
