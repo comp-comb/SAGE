@@ -198,3 +198,7 @@ cython_debug/
 
 #results folder containing large info as well
 /Results
+
+
+#model logs
+/logs
