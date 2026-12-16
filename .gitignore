@@ -192,3 +192,9 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+#data folder containing large datasets
+/data
+
+#results folder containing large info as well
+/Results
