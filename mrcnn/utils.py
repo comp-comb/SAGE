@@ -51,12 +51,12 @@ import re
 COCO_MODEL_URL = "https://github.com/matterport/Mask_RCNN/releases/download/v2.0/mask_rcnn_coco.h5"
 
 #URL from which to download zip of SAGE pretrained models
-PRETRAIN_URL = "https://github.com/timday23/SAGE_TPD/releases/download/v1.1.0/pretrained_models.zip"
+PRETRAIN_URL = "https://github.com/comp-comb/SAGE/releases/download/pre-trained_models_v1.1.0/pretrained_models.zip"
 
 
-Final_v1_URL = "https://github.com/timday23/SAGE_TPD/releases/download/Datasets/Final_v1.zip"
+Final_v1_URL = "https://github.com/comp-comb/SAGE/releases/download/datasets_v1.1.0/Final_v1.zip"
 
-Synth_40_URL = "https://github.com/timday23/SAGE_TPD/releases/download/Datasets/Synth_40.zip"
+Synth_40_URL = "https://github.com/comp-comb/SAGE/releases/download/datasets_v1.1.0/Synth_40.zip"
 
 
 ############################################################
